@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Layers Clone</title>
+    <link rel="icon" href="Img/fav-icon1.png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <style>
+        /* Custom styling for form elements */
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 600px;
+            margin-top: 50px;
+        }
+
+        .nav-pills .nav-link {
+            border-radius: 0.25rem 0.25rem 0 0;
+        }
+
+        .nav-pills .nav-link.active {
+            background-color: #0d6efd;
+            color: white;
+            border-color: #0d6efd;
+        }
+
+        .form-outline input {
+            border-radius: 0.25rem;
+            box-shadow: none;
+            border-color: #ced4da;
+        }
+
+        .form-outline input:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+        }
+
+        .btn-link {
+            color: #0d6efd;
+        }
+
+        .btn-link:hover {
+            text-decoration: underline;
+        }
+
+        .btn-primary {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+        }
+
+        .btn-primary:hover {
+            background-color: #0b5ed7;
+            border-color: #0b5ed7;
+        }
+
+        .text-center {
+            font-size: 0.875rem;
+        }
+
+        .text-center p {
+            font-weight: 500;
+        }
+
+        .form-check-label {
+            font-size: 0.875rem;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="main_menu container-fluid">
+        <nav class="navbar navbar-expand-lg navbar-light main_box">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <a class="navbar-brand logo_h" href="index.html">
+                    <img src="logos/logo.webp" alt="Logo" class="img-fluid" style="height: 40px; width: auto;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse offset justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav menu_nav ms-auto">
+                        <li class="nav-item submenu dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                role="button" aria-haspopup="true" aria-expanded="false">Mobile Skins</a>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item"><a class="nav-link" href="iphone.html">iphone</a></li>
+                                <li class="nav-item"><a class="nav-link" href="Google.html">Google</a></li>
+                                <li class="nav-item"><a class="nav-link" href="samsung.html">Samsung</a></li>
+                                <li class="nav-item"><a class="nav-link" href="Vivo.html">Vivo</a></li>
+                                <li class="nav-item"><a class="nav-link" href="Oneplus.html">Oneplus</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Nothing</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Tecno</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Asus</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Xiaomi</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">POCO</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">realme</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">IQOO</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">OPPO</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item submenu dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false">Laptops Skins</a>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item"><a class="nav-link" href="Macbook.html">Macbook</a></li>
+                                <li class="nav-item"><a class="nav-link" href="Windows.html">Windows</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item submenu dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false">Skin Collections</a>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item"><a class="nav-link" href="">Midas Touch (New)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Dark</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Cyberforce</a></li>
+                                <li class="nav-item"><a class="nav-link" href="">Sky is not the Limit</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="">Build Your Device Skin</a></li>
+                        <li class="nav-item"><a class="nav-link" href="How to apply.html">How To Apply</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="Login.html">Login</a></li>
+                    </ul>
+                    <ul class="list-unstyled list-inline my-2">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+    <div class="container mt-5">
+        <!-- Pills navs -->
+        <ul class="nav nav-pills nav-justified mb-3" id="ex1" role="tablist">
+            <li class="nav-item" role="presentation">
+                <a class="nav-link active" id="tab-login" data-bs-toggle="pill" href="#pills-login" role="tab"
+                    aria-controls="pills-login" aria-selected="true">Login</a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" id="tab-register" data-bs-toggle="pill" href="#pills-register" role="tab"
+                    aria-controls="pills-register" aria-selected="false">Register</a>
+            </li>
+        </ul>
+        <!-- Pills content -->
+        <div class="tab-content">
+            <!-- Login Tab -->
+            <div class="tab-pane fade show active" id="pills-login" role="tabpanel" aria-labelledby="tab-login">
+                <form>
+                    <div class="text-center mb-3">
+                        <p>Sign in with:</p>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-google"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-twitter"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-github"></i>
+                        </button>
+                    </div>
+                    <p class="text-center">or:</p>
+                    <!-- Email input -->
+                    <div class="form-outline mb-4">
+                        <input type="email" id="loginName" class="form-control" required />
+                        <label class="form-label" for="loginName">Email or username</label>
+                    </div>
+                    <!-- Password input -->
+                    <div class="form-outline mb-4">
+                        <input type="password" id="loginPassword" class="form-control" required />
+                        <label class="form-label" for="loginPassword">Password</label>
+                    </div>
+                    <!-- 2 column grid layout -->
+                    <div class="row mb-4">
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <div class="form-check mb-3 mb-md-0">
+                                <input class="form-check-input" type="checkbox" value="" id="loginCheck" checked />
+                                <label class="form-check-label" for="loginCheck"> Remember me </label>
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <a href="#!">Forgot password?</a>
+                        </div>
+                    </div>
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-primary btn-block mb-4">Sign in</button>
+                    <!-- Register link -->
+                    <div class="text-center">
+                        <p>Not a member? <a href="#pills-register" data-bs-toggle="pill"
+                                data-bs-target="#pills-register">Register</a></p>
+                    </div>
+                </form>
+            </div>
+            <!-- Register Tab -->
+            <div class="tab-pane fade" id="pills-register" role="tabpanel" aria-labelledby="tab-register">
+                <form>
+                    <div class="text-center mb-3">
+                        <p>Sign up with:</p>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-google"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-twitter"></i>
+                        </button>
+                        <button type="button" class="btn btn-link btn-floating mx-1">
+                            <i class="fab fa-github"></i>
+                        </button>
+                    </div>
+                    <p class="text-center">or:</p>
+                    <!-- Name input -->
+                    <div class="form-outline mb-4">
+                        <input type="text" id="registerName" class="form-control" required />
+                        <label class="form-label" for="registerName">Name</label>
+                    </div>
+                    <!-- Username input -->
+                    <div class="form-outline mb-4">
+                        <input type="text" id="registerUsername" class="form-control" required />
+                        <label class="form-label" for="registerUsername">Username</label>
+                    </div>
+                    <!-- Email input -->
+                    <div class="form-outline mb-4">
+                        <input type="email" id="registerEmail" class="form-control" required />
+                        <label class="form-label" for="registerEmail">Email</label>
+                    </div>
+                    <!-- Password input -->
+                    <div class="form-outline mb-4">
+                        <input type="password" id="registerPassword" class="form-control" required />
+                        <label class="form-label" for="registerPassword">Password</label>
+                    </div>
+                    <!-- Repeat Password input -->
+                    <div class="form-outline mb-4">
+                        <input type="password" id="registerRepeatPassword" class="form-control" required />
+                        <label class="form-label" for="registerRepeatPassword">Repeat password</label>
+                    </div>
+                    <!-- Checkbox -->
+                    <div class="form-check d-flex justify-content-center mb-4">
+                        <input class="form-check-input me-2" type="checkbox" value="" id="registerCheck" checked />
+                        <label class="form-check-label" for="registerCheck">
+                            I have read and agree to the terms
+                        </label>
+                    </div>
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-primary btn-block mb-3">Sign up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="container-fluid text-center text-lg-start bg-dark text-white pt-5">
+        <div class="container pb-4 border-bottom border-secondary">
+            <section class="d-flex justify-content-center justify-content-lg-between align-items-center">
+                <div class="me-5 d-none d-lg-block">
+                    <span>Get connected with us on social networks:</span>
+                </div>
+                <div>
+                    <a href="" class="me-4 text-white"><i class="fab fa-facebook-f"></i></a>
+                    <a href="" class="me-4 text-white"><i class="fab fa-twitter"></i></a>
+                    <a href="" class="me-4 text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="" class="me-4 text-white"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </section>
+        </div>
+
+        <section class="py-5">
+            <div class="container text-center text-md-start">
+                <div class="row mt-3">
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Layers Clone</h6>
+                        <img src="logos/logo.webp" alt="Logo" class="img-fluid mb-3" style="max-height: 60px;">
+                        <p class="small text-secondary">Premium skins for your favorite devices. Personalize, protect, and stand out.</p>
+                    </div>
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Products</h6>
+                        <p><a href="Index.html" class="text-white text-decoration-none">Mobile Skins</a></p>
+                        <p><a href="Index.html" class="text-white text-decoration-none">Laptops Skins</a></p>
+                    </div>
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Help Center</h6>
+                        <p><a href="#!" class="text-white text-decoration-none">Privacy Policy</a></p>
+                        <p><a href="#!" class="text-white text-decoration-none">Orders</a></p>
+                    </div>
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                        <p><i class="fas fa-home me-3"></i> Anand, Gujarat</p>
+                        <p><i class="fas fa-envelope me-3"></i> sdevraj2122@gmail.com</p>
+                        <p><i class="fas fa-phone me-3"></i> +91 9265344331</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center p-4 border-top border-secondary">
+            © 2024 Copyright: <a class="text-white fw-bold text-decoration-none" href="#">s_Devrajsinh</a>
+        </div>
+    </footer>
+    <!-- Footer -->
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
